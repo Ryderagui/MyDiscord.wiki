@@ -1,6 +1,6 @@
 # Feature List
 
-MyDiscord is a Discord clone.
+MyDiscord is a Discord clone which is a community app that allows users to create their own servers and build communities with shared interests. 
 
 ## 1. Hosting (04/21/2023)
 
