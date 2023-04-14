@@ -12,9 +12,81 @@
 | `created_at`        | datetime      | not null                 |
 | `updated_at`        | datetime      | not null                 |
 
-* index on `username, unqiue: true`
+* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_many servers`
+* `has_many communities`
 * `has_many friends`
+
+## `communities`
+
+
+| **column name**     | **data type** | **details**                    |  
+|---------------------|---------------|--------------------------------|
+| `id`                | bigint        | not null, primary key          |   
+| `title`             | string        | not null                       |  
+| `creator_id`        | integer       | not null, indexed, foreign key |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
+
+* index on `creator`
+* index on `member`
+* `creator_id` references `users`
+* `belongs_to author`
+* `has_many members`
+* `has_many channels`
+
+
+## `channels`
+
+| **column name**     | **data type** | **details**                    |  
+|---------------------|---------------|--------------------------------|
+| `id`                | bigint        | not null, primary key          |   
+| `title`             | string        | not null                       |  
+| `server_id`         | integer       | not null, indexed, foreign key |
+| `author_id`         | integer       | not null, indexed, foreign key |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
+
+* index on `author`
+* index on `server`
+* `server_id` references `server`
+* `author_id` references `users`
+* `belongs_to author`
+* `belongs_to server`
+
+## `membership`
+
+| **column name**     | **data type** | **details**                    |  
+|---------------------|---------------|--------------------------------|
+| `id`                | bigint        | not null, primary key          |  
+| `server_id`         | integer       | not null, indexed, foreign key |
+| `member_id`         | integer       | not null, indexed, foreign key |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
+
+* index on `server`
+* index on `member`
+* `server_id` references `server`
+* `member_id` references `users`
+* `belongs_to member`
+* `belongs_to server`
+
+## `friends`
+
+| **column name**     | **data type** | **details**                    |  
+|---------------------|---------------|--------------------------------|
+| `id`                | bigint        | not null, primary key          |  
+| `firstuser_id`      | integer       | not null, indexed, foreign key |
+| `seconduser_id`     | integer       | not null, indexed, foreign key |
+| `created_at`        | datetime      | not null                       |
+| `updated_at`        | datetime      | not null                       |
+
+* index on `firstuser`
+* index on `seconduser`
+* unique on `[:firstuser_id, :seconduser_id]`
+* `firstuser_id` references `users`
+* `seconduser_id` references `users`
+* `belongs_to member`
+* `belongs_to server`
 
