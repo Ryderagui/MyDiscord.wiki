@@ -72,21 +72,21 @@
 * `belongs_to member`
 * `belongs_to server`
 
-## `friends`
+## `posts`
 
 | **column name**     | **data type** | **details**                    |  
 |---------------------|---------------|--------------------------------|
 | `id`                | bigint        | not null, primary key          |  
-| `firstuser_id`      | integer       | not null, indexed, foreign key |
-| `seconduser_id`     | integer       | not null, indexed, foreign key |
+| `body`              | string        | not null                       |
+| `author_id`         | integer       | not null, indexed, foreign key |
+| `channel_id`        | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-* index on `firstuser`
-* index on `seconduser`
-* unique on `[:firstuser_id, :seconduser_id]`
-* `firstuser_id` references `users`
-* `seconduser_id` references `users`
-* `belongs_to member`
-* `belongs_to server`
+* index on `author`
+* index on `channel`
+* `author_id` references `users`
+* `channel_id` references `users`
+* `belongs_to author`
+* `belongs_to channel`
 
