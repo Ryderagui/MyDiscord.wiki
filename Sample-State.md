@@ -1,77 +1,82 @@
 # Sample State of Redux Store
 
-entities: {
-    communities: {
-      1: {
-        id: 1,
-        title: "App Academy",
-        authorId: 5,
-      },
-      2: {
-        id: 2,
-        title: "Star Wars",
-        authorId: 8,
-      },
-    },
-    users: {
-      5: {
-        id: 5,
-        username: "Ryder94",       
-      },
-      8: {
-        id: 8,
-        username: "Patrick96",
-      }
-    },
-    session: { currentUserId: 5 }
-}
-    membership: {
+```js
+{
+    entities: {
+        communities: {
         1: {
-           id: 1, 
-           memberId: 5,
-           serverId: 1
-        }
+            id: 1,
+            title: "App Academy",
+            authorId: 5,
+        },
         2: {
-           id: 2, 
-           memberId: 8,
-           serverId: 2
+            id: 2,
+            title: "Star Wars",
+            authorId: 8,
+        },
+        },
+        users: {
+        5: {
+            id: 5,
+            username: "Ryder94",       
+        },
+        8: {
+            id: 8,
+            username: "Patrick96",
         }
-        3: {
-           id: 3, 
-           memberId: 8,
-           serverId: 1
+        },
+        membership: {
+            1: {
+            id: 1, 
+            memberId: 5,
+            serverId: 1
+            },
+            2: {
+            id: 2, 
+            memberId: 8,
+            serverId: 2
+            },
+            3: {
+            id: 3, 
+            memberId: 8,
+            serverId: 1
+            }
         }
-     channels: {
-        1: {
-           id: 1, 
-           authorId: 5,
-           serverId: 1
+        channels: {
+            1: {
+            id: 1, 
+            authorId: 5,
+            serverId: 1
+            },
+            2: {
+            id: 2, 
+            authorId: 5,
+            serverId: 1
+            },
+            3: {
+            id: 3, 
+            memberId: 8,
+            serverId: 2
+            }
         }
-        2: {
-           id: 2, 
-           authorId: 5,
-           serverId: 1
-        }
-        3: {
-           id: 3, 
-           memberId: 8,
-           serverId: 2
-        }
-     posts: {
-        1: {
-           id: 1, 
-           body: "Who has watched all of Mando?"
-           authorId: 8,
-           channelId: 2
-        }
-        2: {
-           id: 2, 
-           body: "Who can help me with Redux?"
-           authorId: 5,
-           channelId: 1
+        posts: {
+            1: {
+            id: 1, 
+            body: "Who has watched all of Mando?"
+            authorId: 8,
+            channelId: 2
+            },
+            2: {
+            id: 2, 
+            body: "Who can help me with Redux?"
+            authorId: 5,
+            channelId: 1
+            }
         }
     }
-  },
-  errors: {
+    session: { currentUserId: 5 }
+    errors: {
     login: ["Incorrect username or password"],
-  },
+    }
+}
+```
