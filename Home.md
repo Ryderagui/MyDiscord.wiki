@@ -4,6 +4,6 @@ Welcome to the MyDiscord wiki!
 
 + [MVP List](MVP-list)
 + [Schema](Schema)
-+ [Sample State](Sample State)
++ [Sample State](Sample-State)
 + [Component Hierarchy]
 + [Wireframes]
