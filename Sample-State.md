@@ -7,12 +7,12 @@
         1: {
             id: 1,
             title: "App Academy",
-            authorId: 5,
+            authorId: 5
         },
         2: {
             id: 2,
             title: "Star Wars",
-            authorId: 8,
+            authorId: 8
         },
         },
         users: {
