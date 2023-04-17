@@ -1,0 +1,1 @@
+# Sample State of Redux Store
