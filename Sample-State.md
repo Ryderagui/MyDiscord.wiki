@@ -62,13 +62,13 @@
         posts: {
             1: {
             id: 1, 
-            body: "Who has watched all of Mando?"
+            body: "Who has watched all of Mando?",
             authorId: 8,
             channelId: 2
             },
             2: {
             id: 2, 
-            body: "Who can help me with Redux?"
+            body: "Who can help me with Redux?",
             authorId: 5,
             channelId: 1
             }
