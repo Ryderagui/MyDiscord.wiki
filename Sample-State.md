@@ -46,18 +46,19 @@
             1: {
             id: 1, 
             authorId: 5,
-            communityId: 1
+            communityId: 1,
             messageIdList: [2]
             },
             2: {
             id: 2, 
             authorId: 5,
-            communityId: 1
+            communityId: 1,
+            messageIdList: []
             },
             3: {
             id: 3, 
             memberId: 8,
-            communityId: 2
+            communityId: 2,
             messageIdList: [1]
             }
         }
