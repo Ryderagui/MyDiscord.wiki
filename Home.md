@@ -1,6 +1,6 @@
 Welcome to the MyDiscord wiki!
 
-Live Project(Live_Project)
+[Live Project](Live_Project)
 
 # MyDiscord Proposal
 
