@@ -29,35 +29,35 @@
             1: {
             id: 1, 
             memberId: 5,
-            serverId: 1
+            communityId: 1
             },
             2: {
             id: 2, 
             memberId: 8,
-            serverId: 2
+            communityId: 2
             },
             3: {
             id: 3, 
             memberId: 8,
-            serverId: 1
+            communityId: 1
             }
         }
         channels: {
             1: {
             id: 1, 
             authorId: 5,
-            serverId: 1
+            communityId: 1
             messageIdList: [2]
             },
             2: {
             id: 2, 
             authorId: 5,
-            serverId: 1
+            communityId: 1
             },
             3: {
             id: 3, 
             memberId: 8,
-            serverId: 2
+            communityId: 2
             messageIdList: [1]
             }
         }
