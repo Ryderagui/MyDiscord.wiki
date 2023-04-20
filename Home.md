@@ -5,5 +5,5 @@ Welcome to the MyDiscord wiki!
 + [MVP List](MVP-list)
 + [Schema](Schema)
 + [Sample State](Sample-State)
-+ [Frontend Routes](Frontend Routes)
-+ [Backend Routes](Backend Routes)
++ [Frontend Routes](Frontend-Routes)
++ [Backend Routes](Backend-Routes)
