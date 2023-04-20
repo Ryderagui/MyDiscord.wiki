@@ -11,8 +11,8 @@
 + `/users/:userId/:communityId`
     + `CommunityList`
     + `CommunityShow`
-       +`ChannelIndex`
-       +`CurrentChannel`
+       + `ChannelIndex`
+       + `CurrentChannel`
 + `/community/new`
     + `CommunityForm`
 + `/community/:communityId/edit`
