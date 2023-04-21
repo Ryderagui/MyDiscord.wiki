@@ -30,6 +30,7 @@
 + `GET /api/communities/:communityId/channels` - returns channel list for a community
 + `GET /api/communities/:communityId/:channelId` - returns a channel
 + `POST /api/communities/:communityId/channels` - creates a channel
++ `PATCH /api/communities/:communityId/:channelId` - deletes a channel
 + `DELETE /api/communities/:communityId/:channelId` - deletes a channel
 
 **`messages`**
