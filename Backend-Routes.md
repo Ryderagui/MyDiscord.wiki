@@ -33,5 +33,7 @@
 + `DELETE /api/communities/:id/channels/:id` - deletes a channel
 
 **`messages`**
-+ `GET /api/communities/:id/channels/:id/messages` - returns all messages for a channel
-+ `POST /api/communities/:id/channels/:id/messages` - creates a message in the channel
++ `GET /api/communities/:communityId/:channelId - returns all messages for a channel
++ `POST /api/communities/:communityId/:channelId` - creates a message in the channel
++ `PATCH /api/communities/:communityId/:channelId/:messageId` - creates a message in the channel
++ `DELETE /api/communities/:communityId/:channelId/:messageId` - creates a message in the channel
