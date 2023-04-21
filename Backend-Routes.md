@@ -20,17 +20,17 @@
 **`communities`**
 
 + `GET /api/communities` - returns community list
-+ `GET /api/communities/:id` - returns a community
++ `GET /api/communities/:communityId` - returns a community
 + `POST /api/communities` - creates a community
-+ `PATCH /api/communities/:id` - edits a community
-+ `DELETE /api/communities/:id` - deletes a community
++ `PATCH /api/communities/:communityId` - edits a community
++ `DELETE /api/communities/:communityId` - deletes a community
 
 **`channels`**
 
-+ `GET /api/communities/:id/channels` - returns channel list for a community
-+ `GET /api/communities/:id/channels/:id` - returns a channel
-+ `POST /api/communities/:id/channels` - creates a channel
-+ `DELETE /api/communities/:id/channels/:id` - deletes a channel
++ `GET /api/communities/:communityId/channels` - returns channel list for a community
++ `GET /api/communities/:communityId/:channelId` - returns a channel
++ `POST /api/communities/:communityId/channels` - creates a channel
++ `DELETE /api/communities/:communityId/:channelId` - deletes a channel
 
 **`messages`**
 + `GET /api/communities/:communityId/:channelId - returns all messages for a channel
