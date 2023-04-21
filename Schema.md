@@ -25,6 +25,7 @@
 |---------------------|---------------|--------------------------------|
 | `id`                | bigint        | not null, primary key          |   
 | `title`             | string        | not null                       |  
+| `type`              | boolean       | not null                       |  
 | `creator_id`        | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
@@ -43,36 +44,37 @@
 |---------------------|---------------|--------------------------------|
 | `id`                | bigint        | not null, primary key          |   
 | `title`             | string        | not null                       |  
-| `server_id`         | integer       | not null, indexed, foreign key |
+| `community_id`         | integer       | not null, indexed, foreign key |
 | `author_id`         | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
 * index on `author`
-* index on `server`
-* `server_id` references `server`
+* index on `community`
+* `community_id` references `community`
 * `author_id` references `users`
 * `belongs_to author`
-* `belongs_to server`
+* `belongs_to community`
+* `has_many messages`
 
 ## `membership`
 
 | **column name**     | **data type** | **details**                    |  
 |---------------------|---------------|--------------------------------|
 | `id`                | bigint        | not null, primary key          |  
-| `server_id`         | integer       | not null, indexed, foreign key |
+| `community_id`         | integer       | not null, indexed, foreign key |
 | `member_id`         | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-* index on `server`
+* index on `community`
 * index on `member`
-* `server_id` references `server`
+* `community_id` references `community`
 * `member_id` references `users`
 * `belongs_to member`
-* `belongs_to server`
+* `belongs_to community`
 
-## `posts`
+## `messages`
 
 | **column name**     | **data type** | **details**                    |  
 |---------------------|---------------|--------------------------------|
