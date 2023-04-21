@@ -47,22 +47,19 @@
             id: 1, 
             authorId: 5,
             communityId: 1,
-            messageIdList: [2]
             },
             2: {
             id: 2, 
             authorId: 5,
             communityId: 1,
-            messageIdList: []
             },
             3: {
             id: 3, 
             memberId: 8,
             communityId: 2,
-            messageIdList: [1]
             }
         }
-        messages: {
+        currentMessages: {
             1: {
             id: 1, 
             body: "Who has watched all of Mando?",
