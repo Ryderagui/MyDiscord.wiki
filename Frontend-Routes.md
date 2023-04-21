@@ -8,6 +8,7 @@
     + `LoginForm`
 + `/users/:userId`
     + `CommunityList`
+    + `DiscoverCommunity`
 + `/users/:userId/:communityId`
     + `CommunityList`
     + `CommunityShow`
