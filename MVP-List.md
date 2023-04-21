@@ -22,9 +22,9 @@ MyDiscord is a Discord clone which is a social media app that allows users to bu
 * Users can send messages in chat channels within a server
 * Users can delete messages or edit messages they have sent on a server
 
-## 6. User Profile (05/02/2023, 1 day) 
-* Users have a simple homepage with the list of servers they are apart of
-* Users can join, create and destroy servers from this page
+## 6. Discover Communities Page (05/02/2023, 1 day) 
+* All Users show pages includes a communities home page with a list of public communities to join.
+* Users can search communities and easily join any communities on this list.
 
 ## 7. Upload (Bonus)
 * Users can upload images or video to chat channels
