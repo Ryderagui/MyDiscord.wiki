@@ -26,7 +26,7 @@
 | `id`                | bigint        | not null, primary key          |   
 | `title`             | string        | not null                       |  
 | `type`              | boolean       | not null                       |  
-| `creator_id`        | integer       | not null, indexed, foreign key |
+| `user_id`        | integer       | not null, indexed, foreign key |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
